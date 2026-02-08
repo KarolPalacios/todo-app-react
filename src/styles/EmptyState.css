@@ -1,0 +1,37 @@
+.empty-state {
+  margin-top: 4rem;
+  padding: 3rem 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: rgba(168, 85, 247, 0.12);
+  color: #a855f7;
+  font-size: 2rem;
+}
+
+.empty-state h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+  max-width: 360px;
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.4;
+}

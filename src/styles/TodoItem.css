@@ -1,0 +1,115 @@
+.todo-item {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  animation: itemIn 0.25s ease-out;
+}
+
+.todo-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Izquierda */
+.todo-left {
+  display: flex;
+  gap: 12px;
+}
+
+/* Checkbox */
+.todo-checkbox {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+  accent-color: #a855f7;
+  cursor: pointer;
+}
+
+/* Contenido */
+.todo-content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.todo-content p {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Badges */
+.todo-meta {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.badge {
+  font-size: 0.7rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* Categoría */
+.badge-category {
+  background: #f3e8ff;
+  color: #7c3aed;
+}
+
+/* Prioridades */
+.badge-high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.badge-medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.badge-low {
+  background: #ecfeff;
+  color: #0891b2;
+}
+
+/* Completado */
+.todo-item.completed {
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.todo-item.completed h3 {
+  text-decoration: line-through;
+}
+
+/* Botón eliminar */
+.todo-delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #9ca3af;
+  font-size: 1rem;
+}
+
+.todo-delete:hover {
+  color: #ef4444;
+}
+
+@keyframes itemIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
